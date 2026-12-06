@@ -1,0 +1,7 @@
+Étape,Score,Type
+Baseline,0.4661,validation
+Co-visitation (base),0.4827,validation
+Co-visitation optimisée (50 %),0.54,validation
+Co-visitation optimisée (100 %),0.5398,validation
+Soumission Kaggle V2 (50 %),0.54664,officiel
+Soumission Kaggle V3 (100 %),0.55401,officiel
