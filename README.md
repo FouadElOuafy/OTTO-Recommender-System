@@ -14,7 +14,7 @@
 
 ---
 
-## 📌 1. Le projet en bref
+##  1. Le projet en bref
 
 OTTO est la plus grande boutique en ligne d'Allemagne. Quand un client navigue, le site doit lui proposer les produits qu'il va le plus probablement **cliquer**, **mettre au panier** ou **acheter**.
 Le challenge Kaggle [OTTO – Multi-Objective Recommender System](https://www.kaggle.com/competitions/otto-recommender-system) nous donne le début de chaque session (la liste des produits vus, avec l'heure et le type d'action). Nous devons prédire **ce qui se passe après**.
@@ -49,7 +49,7 @@ Chaque événement contient : `aid` (identifiant du produit), `ts` (horodatage) 
 
 ---
 
-## 🧠 3. Notre méthode
+##  3. Notre méthode
 
 ```mermaid
 flowchart LR
@@ -87,7 +87,7 @@ On additionne ensuite les scores des voisins de chaque produit, plus un bonus po
 
 ---
 
-## 🧪 4. Résultats
+##  4. Résultats
 
 ### Validation locale (100 000 sessions de la dernière semaine)
 
@@ -106,7 +106,7 @@ Cinq réglages testés. Le meilleur (D) regarde **50 événements** au lieu de 1
 
 ![Réglage](results/reglage.png)
 
-### 🏆 Score officiel Kaggle
+###  Score officiel Kaggle
 
 | Version | Données d'entraînement | Score public |
 |---|---|:--:|
@@ -117,7 +117,7 @@ Cinq réglages testés. Le meilleur (D) regarde **50 événements** au lieu de 1
 
 ---
 
-## 💡 5. Analyse et conclusions
+##  5. Analyse et conclusions
 
 1. **La co-visitation seule est déjà très forte.** Elle bat nettement la baseline sur les clics (+0,16) et les paniers (+0,07).
 2. **Les achats dépendent de l'historique de la session.** Un client achète souvent un produit qu'il a déjà mis au panier ou regardé. Le premier modèle (historique court) perdait sur les achats ; allonger l'historique à 50 événements a fait passer le score de 0,483 à 0,540.
@@ -157,7 +157,7 @@ Le fichier `submission.csv` (plusieurs centaines de Mo) et les données ne sont 
 
 ---
 
-## 🚀 7. Reproduire
+## 7. Reproduire
 
 1. Ouvrir un notebook **Kaggle** (CPU suffit), ajouter la compétition OTTO en entrée.
 2. Exécuter les cellules du notebook dans l'ordre : vérifications, conversion Parquet, validation, co-visitation, prédiction.
@@ -166,7 +166,7 @@ Le fichier `submission.csv` (plusieurs centaines de Mo) et les données ne sont 
 
 ---
 
-## 🙏 8. Références
+##  8. Références
 
 - [Compétition OTTO sur Kaggle](https://www.kaggle.com/competitions/otto-recommender-system)
 - DuckDB : moteur SQL analytique utilisé pour la préparation des données
