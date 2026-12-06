@@ -1,6 +1,6 @@
 <div align="center">
 
-# 🛒 OTTO : Multi-Objective Recommender System
+#  OTTO : Multi-Objective Recommender System
 
 **Prédire, pour chaque session d'achat en ligne, les produits qui seront cliqués, ajoutés au panier et achetés.**
 
